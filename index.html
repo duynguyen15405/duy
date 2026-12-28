@@ -1,49 +1,743 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Portfolio của Duy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-  <style>
-    :root{--paper:#f2f5f2;--surface:#e9eeea;--ink:#0f1f19;--ink2:#4a5b54;--rule:#c6d2ca;--grid:#e4eae5;--accent:#0b7a58;--onaccent:#fff;--mark:#f4d35e;color-scheme:light}
-    :root[data-theme="dark"]{--paper:#0d1613;--surface:#15211c;--ink:#e6eee9;--ink2:#9db0a7;--rule:#27362f;--grid:#111c18;--accent:#46cfa0;--onaccent:#07140f;--mark:#6a5815;color-scheme:dark}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.65}.shell{padding-inline:max(16px,env(safe-area-inset-left));}.in{max-width:1080px;margin:auto}.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--rule)}.top .in{display:flex;align-items:center;gap:12px;padding-block:12px}.brand{font-weight:800;font-size:1.05rem;text-decoration:none;margin-right:auto}.nav{display:flex;gap:2px}.nav a{font-family:"JetBrains Mono",monospace;font-size:.8rem;text-decoration:none;padding:6px 10px;color:var(--ink2);border-bottom:2px solid transparent}.nav a[aria-current]{color:var(--ink);border-bottom-color:var(--accent)}.theme{font-family:"JetBrains Mono",monospace;font-size:.75rem;border:1px solid var(--rule);background:transparent;color:var(--ink2);padding:6px 10px;cursor:pointer}main{padding-block:56px 72px}.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--ink2);letter-spacing:.04em;text-transform:uppercase}.hero{font-size:clamp(3rem,10vw,6.2rem);line-height:1;letter-spacing:-.035em;margin:14px 0 22px}.mark{background:linear-gradient(transparent 58%,var(--mark) 58%);padding-inline:4px;margin-inline:-4px}.lead{max-width:60ch;font-size:1.12rem;margin:0 0 28px}.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{font-family:"JetBrains Mono",monospace;font-size:.85rem;text-decoration:none;padding:11px 18px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.btn.solid{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}.block{margin-top:72px}.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:20px}.sec,.page-title{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;margin:0}.row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:6px 32px;padding:18px 0;border-top:1px solid var(--rule)}.row:last-child{border-bottom:1px solid var(--rule)}.row h3,.t{font-size:1.05rem;margin:0;font-weight:700}.row p{margin:0;color:var(--ink2)}.date{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--ink2)}.stats{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border-block:1px solid var(--rule)}.stat{padding:22px 20px 22px 0}.stat+.stat{border-left:1px solid var(--rule);padding-left:20px}.stat b{display:block;font-size:clamp(2rem,4.2vw,3.2rem);line-height:1;color:var(--accent)}.stat span{display:block;margin-top:8px;color:var(--ink2);font-size:.92rem}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}.card{background:var(--surface);border:1px solid var(--rule);padding:20px;display:flex;flex-direction:column;gap:10px}.card.wide{grid-column:1/-1}.card h3{margin:0;font-size:1.08rem}.card p{margin:0;color:var(--ink2)}.meta{display:flex;gap:8px;flex-wrap:wrap}.chip{font-family:"JetBrains Mono",monospace;font-size:.72rem;padding:3px 8px;border:1px solid var(--rule);color:var(--ink2)}.chip.ok{color:var(--accent);border-color:var(--accent)}.bars{display:grid;gap:8px;max-width:640px}.bar{display:grid;grid-template-columns:15rem minmax(0,1fr) 3.2rem;align-items:center;gap:10px}.track{height:10px;background:var(--grid);border:1px solid var(--rule)}.track i{display:block;height:100%;background:var(--accent)}.v{font-family:"JetBrains Mono",monospace;text-align:right;color:var(--ink2)}.contact{margin-top:72px;padding:28px 0;border-top:1px solid var(--ink);display:grid;gap:14px}.status{display:flex;align-items:center;gap:8px;font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--ink2)}.dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}.mail{display:flex;gap:10px;flex-wrap:wrap}.mail code{font-family:"JetBrains Mono",monospace;background:var(--surface);padding:8px 12px;border:1px solid var(--rule);user-select:all}.page-title{font-size:clamp(2.2rem,7vw,3.8rem);margin-bottom:12px}.page-sub{max-width:58ch;color:var(--ink2);margin:0 0 36px}.sub-h{font-family:"JetBrains Mono",monospace;font-size:.78rem;text-transform:uppercase;color:var(--ink2);margin:44px 0 10px}.view[hidden]{display:none!important}footer{border-top:1px solid var(--rule);padding-block:22px 40px;font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--ink2)}footer .in{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}@media(max-width:720px){.top{position:static}.top .in{flex-wrap:wrap}.theme{order:2}.nav{order:3;flex-basis:100%;margin-left:-10px}main{padding-block:40px 56px}.row{grid-template-columns:1fr;gap:4px}.stats{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--rule);padding-left:0}.block{margin-top:56px}.bar{grid-template-columns:1fr 3.2rem}.bar .k{grid-column:1/-1}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfolio của Duy</title>
+<meta name="claude:search" content="Trang portfolio cá nhân của một sinh viên năm cuối ngành Quản lý kinh tế đang tìm thực tập. Người xem chuyển giữa Trang chủ, Hành trình và Dự án để đọc về đề tài nghiên cứu khoa học, kinh nghiệm tư vấn bán hàng, điểm IELTS và cách liên hệ. Thẻ đề tài nghiên cứu có hình động minh họa các yếu tố xã hội kéo người tiêu dùng tới quyết định mua. Giao diện nền giấy kẻ ô xanh nhạt, chữ đậm, một vệt highlight vàng, có chế độ sáng và tối. Còn gọi là CV online, hồ sơ cá nhân, trang giới thiệu bản thân.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+
+/* Layout: ruled-ledger pages on graph paper. Left label column, right content column, one highlighter mark as the single loud gesture. */
+:root {
+  --paper: #F2F5F2;
+  --surface: #E9EEEA;
+  --ink: #0F1F19;
+  --ink-2: #4A5B54;
+  --rule: #C6D2CA;
+  --grid: #E4EAE5;
+  --accent: #0B7A58;
+  --on-accent: #FFFFFF;
+  --mark: #F4D35E;
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-util: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0D1613;
+    --surface: #15211C;
+    --ink: #E6EEE9;
+    --ink-2: #9DB0A7;
+    --rule: #27362F;
+    --grid: #111C18;
+    --accent: #46CFA0;
+    --on-accent: #07140F;
+    --mark: #6A5815;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0D1613;
+  --surface: #15211C;
+  --ink: #E6EEE9;
+  --ink-2: #9DB0A7;
+  --rule: #27362F;
+  --grid: #111C18;
+  --accent: #46CFA0;
+  --on-accent: #07140F;
+  --mark: #6A5815;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--paper);
+  z-index: 30;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.shell {
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.in { max-width: 1080px; margin: 0 auto; }
+
+/* header */
+.top {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.top .in {
+  display: flex;
+  align-items: center;
+  gap: 10px 16px;
+  flex-wrap: wrap;
+  padding-block: 12px;
+}
+.brand { font-weight: 800; letter-spacing: -0.02em; text-decoration: none; font-size: 1.05rem; margin-right: auto; }
+.nav { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+.nav a {
+  font-family: var(--font-util);
+  font-size: 0.8rem;
+  text-decoration: none;
+  padding: 6px 10px;
+  color: var(--ink-2);
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover { color: var(--ink); }
+.nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.theme-btn {
+  font-family: var(--font-util);
+  font-size: 0.75rem;
+  background: transparent;
+  color: var(--ink-2);
+  border: 1px solid var(--rule);
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.theme-btn:hover { color: var(--ink); border-color: var(--ink-2); }
+
+main { padding-block: 56px 72px; }
+.view[hidden] { display: none !important; }
+
+.eyebrow {
+  font-family: var(--font-util);
+  font-size: 0.78rem;
+  color: var(--ink-2);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+h1.hero {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.9rem, 10vw, 6.2rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin: 14px 0 22px;
+  text-wrap: balance;
+}
+.mark { background: linear-gradient(transparent 58%, var(--mark) 58%); padding: 0 4px; margin: 0 -4px; }
+.lead { max-width: 60ch; font-size: 1.12rem; color: var(--ink); margin: 0 0 28px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  font-family: var(--font-util);
+  font-size: 0.85rem;
+  text-decoration: none;
+  padding: 11px 18px;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  background: transparent;
+  color: var(--ink);
+}
+.btn.solid { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.btn:hover { transform: translateY(-1px); }
+.btn { transition: transform 0.15s ease; }
+
+h2.sec {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0;
+  text-wrap: balance;
+}
+.block { margin-top: 72px; }
+.block > .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+.more { font-family: var(--font-util); font-size: 0.8rem; color: var(--accent); }
+
+.row {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 6px 32px;
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+}
+.row:last-child { border-bottom: 1px solid var(--rule); }
+.row h3 { margin: 0; font-size: 1.02rem; font-weight: 700; line-height: 1.4; }
+.row p { margin: 0; color: var(--ink-2); max-width: 62ch; }
+.row .date { font-family: var(--font-util); font-size: 0.82rem; color: var(--ink-2); padding-top: 3px; }
+.row .t { font-weight: 700; font-size: 1.05rem; margin: 0 0 4px; line-height: 1.4; }
+.row ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); max-width: 62ch; }
+
+/* --n = số ô; gán khi vẽ để các cột luôn đều nhau */
+.stats { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.stat { padding: 22px 20px 22px 0; min-width: 0; }
+.stat + .stat { border-left: 1px solid var(--rule); padding-left: 20px; }
+.stat b { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1; letter-spacing: -0.03em; color: var(--accent); }
+.stat span { display: block; margin-top: 8px; color: var(--ink-2); font-size: 0.92rem; max-width: 26ch; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--rule); padding: 20px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card h3 { margin: 0; font-size: 1.08rem; line-height: 1.35; font-weight: 700; text-wrap: balance; }
+.card p { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
+.card .role { font-weight: 500; font-size: 0.9rem; color: var(--ink); }
+.card .note { font-size: 0.85rem; }
+.card .more { align-self: flex-start; }
+.card.wide { grid-column: 1 / -1; }
+.anim { margin: 2px 0; border: 1px solid var(--rule); background-color: var(--paper); background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 32px 32px; }
+.anim canvas { display: block; width: 100%; height: 380px; touch-action: pan-y; }
+.card .anim figcaption { font-size: 0.85rem; line-height: 1.5; color: var(--ink-2); padding: 8px 12px 10px; border-top: 1px solid var(--rule); }
+@media (max-width: 720px) { .anim canvas { height: 420px; } }
+.card p { max-width: 72ch; }
+.bars { display: grid; gap: 8px; max-width: 640px; margin: 4px 0; }
+.card .bars-h { font-family: var(--font-util); font-size: 0.75rem; color: var(--ink-2); }
+.bar { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 3.2rem; align-items: center; gap: 10px; font-size: 0.88rem; line-height: 1.35; }
+.bar .k { color: var(--ink); }
+.bar .track { height: 10px; background: var(--grid); border: 1px solid var(--rule); }
+.bar .track i { display: block; height: 100%; background: var(--accent); }
+.bar .v { font-family: var(--font-util); font-size: 0.8rem; color: var(--ink-2); text-align: right; }
+@media (max-width: 480px) { .bar { grid-template-columns: minmax(0, 1fr) 3.2rem; } .bar .k { grid-column: 1 / -1; } }
+.meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.chip { font-family: var(--font-util); font-size: 0.72rem; padding: 3px 8px; border: 1px solid var(--rule); color: var(--ink-2); }
+.chip.ok { color: var(--accent); border-color: var(--accent); }
+
+.contact { margin-top: 72px; padding: 28px 0; border-top: 1px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.contact h2 { margin: 0; }
+.mail { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.mail code { font-family: var(--font-util); font-size: 0.95rem; user-select: all; background: var(--surface); padding: 8px 12px; border: 1px solid var(--rule); overflow-wrap: anywhere; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-util); font-size: 0.82rem; color: var(--ink-2); }
+.dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; display: inline-block; flex: none; }
+
+.page-title { margin: 0 0 12px; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 7vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.05; }
+.page-sub { max-width: 58ch; color: var(--ink-2); margin: 0 0 36px; }
+.sub-h { font-family: var(--font-util); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-2); margin: 44px 0 10px; }
+
+details.post { border-top: 1px solid var(--rule); padding: 16px 0; }
+details.post:last-child { border-bottom: 1px solid var(--rule); }
+details.post summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style-position: outside; }
+details.post .body { margin-top: 10px; max-width: 62ch; color: var(--ink-2); }
+.soon { display: grid; gap: 0; }
+
+footer { border-top: 1px solid var(--rule); padding-block: 22px 40px; font-family: var(--font-util); font-size: 0.78rem; color: var(--ink-2); }
+footer .in { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+
+@media (max-width: 720px) {
+  /* Điện thoại: tên và nút Sáng/Tối chung một dòng, menu xuống dòng dưới; đầu trang không dính để không chiếm màn hình */
+  .top { position: static; }
+  .theme-btn { order: 2; }
+  .nav { order: 3; flex-basis: 100%; margin-left: -10px; }
+  main { padding-block: 40px 56px; }
+  .row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .stats { grid-template-columns: minmax(0, 1fr); }
+  .stat + .stat { border-left: none; border-top: 1px solid var(--rule); padding-left: 0; }
+  .stat { padding-right: 0; }
+  .stat b { font-size: 2.4rem; }
+  .block { margin-top: 56px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
 </head>
 <body>
-<header class="top shell"><div class="in"><a class="brand" href="#home">Duy</a><nav class="nav" aria-label="Điều hướng chính"><a href="#home" data-nav="home">Trang chủ</a><a href="#journey" data-nav="journey">Hành trình</a><a href="#projects" data-nav="projects">Dự án</a></nav><button class="theme" id="themeBtn" type="button">Sáng / Tối</button></div></header>
-<main class="shell"><div class="in"><section class="view" id="home"></section><section class="view" id="journey" hidden></section><section class="view" id="projects" hidden></section></div></main>
-<footer class="shell"><div class="in"><span>© 2026 Nguyễn Lê Hoàng Duy</span><span>Hà Nội</span></div></footer>
+
+<header class="top shell">
+  <div class="in">
+    <a class="brand" href="#home">Duy</a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#home" data-nav="home">Trang chủ</a>
+      <a href="#journey" data-nav="journey">Hành trình</a>
+      <a href="#projects" data-nav="projects">Dự án</a>
+      <a href="#thoughts" data-nav="thoughts">Góc nghĩ</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" title="Đổi giao diện sáng tối">Sáng / Tối</button>
+  </div>
+</header>
+
+<main class="shell">
+  <div class="in">
+    <section class="view" id="view-home" data-view="home"></section>
+    <section class="view" id="view-journey" data-view="journey" hidden></section>
+    <section class="view" id="view-projects" data-view="projects" hidden></section>
+    <section class="view" id="view-thoughts" data-view="thoughts" hidden></section>
+  </div>
+</main>
+
+<footer class="shell">
+  <div class="in">
+    <span>© 2026 Nguyễn Lê Hoàng Duy</span>
+    <span>Hà Nội</span>
+  </div>
+</footer>
+
 <script>
-var DATA={
- email:"nlhduy1542000@gmail.com",phone:"0912 158 687",cv:"",status:"Sẵn sàng thực tập toàn thời gian từ đầu tháng 1/2027",
- hero:{eyebrow:"Sinh viên Quản lý kinh tế · Đại học Thương mại · Hà Nội",lead:"Mình đang học năm cuối, thích tâm lý học và hay quan sát xem người ta nghĩ gì, cảm thấy gì, vì sao chọn món này mà không chọn món kia. Bạn bè hay tin tưởng tìm đến mình để tâm sự, và mình thường giúp họ nhận ra điều đang khiến họ rối để hiểu bản thân hơn. Sự tò mò về con người đó dẫn mình tới nghiên cứu hành vi người tiêu dùng, tư vấn khóa học và dạy tiếng Anh giao tiếp."},
- areas:[
-  ["Hành vi người tiêu dùng","Đồng tác giả đề tài nghiên cứu khoa học sinh viên về tác động của các yếu tố xã hội đến quyết định mua mỹ phẩm trực tuyến."],
-  ["Nghiên cứu và phân tích số liệu","Tìm đọc tài liệu, thu thập và xử lý dữ liệu khảo sát bằng SPSS cho đề tài NCKH; trong các bài thảo luận nhóm cũng thường nhận phần tìm và phân tích số liệu."],
-  ["Tư vấn và bán hàng","Tư vấn khóa học tiếng Anh cho hơn 80 học viên và phụ huynh tại Bee English Community qua tin nhắn và điện thoại; trực tiếp chốt 2 học viên đăng ký khóa học trên 20 triệu đồng, mang về hơn 40 triệu doanh thu."],
-  ["Trưởng nhóm, slide và thuyết trình","Thường xuyên làm trưởng nhóm trong các bài thảo luận nhóm, hay phụ trách slide và trực tiếp thuyết trình. Slide mình làm từng được giảng viên khen, có bài nhóm đạt 9.4 điểm."],
-  ["Làm video và nội dung","Với các môn cần làm video, mình tự viết kịch bản và lên ý tưởng cảnh quay, được khen là sáng tạo. Hồi cấp 3 mình dựng bản lồng tiếng một phim hoạt hình dài 22 phút từ line thoại của cả tổ."],
-  ["Ứng dụng AI vào công việc","Dùng AI thường xuyên và chọn công cụ theo từng việc. Claude là công cụ chính, Gemini và Claude hỗ trợ làm slide, Grok hỗ trợ tìm nguồn tài liệu. AI làm bản nháp, còn chỉnh sửa và chốt nội dung cuối cùng là việc của mình."]],
- stats:[["7.5","IELTS overall, Listening 9.0 và Reading 8.5 (thi tháng 9/2026)"],["244","người tiêu dùng được khảo sát trong đề tài NCKH"],["80+","học viên và phụ huynh mình đã tư vấn"],["40tr+","doanh thu từ 2 học viên mình chốt"],["3.0","GPA hệ 4 tại Đại học Thương mại"]],
- journey:[["2023 – nay","Đại học Thương mại","Học ngành Quản lý kinh tế, hiện là sinh viên năm cuối."],["2024 – 2025","Bee English Community","Tư vấn khóa học tiếng Anh cho hơn 80 học viên và phụ huynh. Chốt 2 học viên đăng ký khóa trên 20 triệu đồng, tổng doanh thu hơn 40 triệu."],["2024 – 2025","Đề tài nghiên cứu khoa học sinh viên","Cùng nhóm 4 sinh viên nghiên cứu quyết định mua mỹ phẩm trực tuyến. Mình tìm đọc tài liệu, thu thập và xử lý dữ liệu khảo sát 244 người."],["9/2026","IELTS 7.5","Overall 7.5, Listening 9.0 và Reading 8.5."],["11/2026 – nay","Gia sư tiếng Anh giao tiếp","Dạy tiếng Anh giao tiếp cho người đi làm; tự dựng một agent Claude hỗ trợ lên khung cho từng buổi dạy."],["Từ 1/2027","Thực tập","Tìm vị trí thực tập toàn thời gian về kinh doanh, kế hoạch hoặc phân tích."]],
- parttime:[["Nhà hàng Umai29","Làm 2 tháng, luân phiên giữa bếp, thu ngân và phục vụ bàn."],["Phát tờ rơi","Làm thêm phát tờ rơi trực tiếp cho khách hàng."]],
- projects:[{title:"Tác động của các yếu tố xã hội đến quyết định mua hàng mỹ phẩm trực tuyến",type:"Nghiên cứu khoa học sinh viên",status:"Hoàn thành 2025",role:"Đồng tác giả, nhóm 4 sinh viên. Mình tìm đọc và lọc tài liệu tham khảo, thu thập và xử lý dữ liệu.",desc:"Khảo sát 244 người tiêu dùng từng mua mỹ phẩm trực tuyến (10/2024 – 02/2025), xử lý bằng SPSS với Cronbach's Alpha, EFA và hồi quy tuyến tính bội. Cả 5 yếu tố xã hội tác động cùng chiều đến quyết định mua và giải thích 56,9% sự biến thiên.",findings:[["Vai trò và địa vị xã hội","Vai trò, địa vị",0.324],["Nhóm tham khảo","Nhóm tham khảo",0.262],["Gia đình","Gia đình",0.253],["Chuẩn mực xã hội","Chuẩn mực xã hội",0.249],["Phương tiện truyền thông xã hội","Mạng xã hội",0.174]],note:"Giảng viên hướng dẫn: ThS. Ninh Thị Hoàng Lan. Đề tài được giảng viên nhận xét là đủ điều kiện để phát triển thành bài báo khoa học.",tags:["Hành vi tiêu dùng","Khảo sát định lượng","SPSS","Hồi quy tuyến tính"]},{title:"Lồng tiếng một phim hoạt hình dài 22 phút",type:"Dự án cá nhân",status:"Hồi cấp 3",role:"Mình thu thập line thoại của từng thành viên trong tổ rồi tự ghép thành bản lồng tiếng hoàn chỉnh.",desc:"Dự án làm cùng tổ hồi cấp 3: mỗi bạn thu âm phần thoại của mình, mình gom lại, khớp hình và dựng thành một tập phim dài 22 phút.",link:"https://drive.google.com/file/d/1lSqsmJmqZDa66yp85iPbrIGYHqRzT9IP/view",tags:["Dựng video","Lồng tiếng","Phối hợp nhóm"]}]
+/* Nội dung nằm hết trong DATA. Thêm dự án hoặc bài viết mới bằng cách thêm một mục vào mảng tương ứng.
+   phone và cv để trống thì trang tự ẩn. Mục Góc nghĩ tự hiện trên menu khi posts có ít nhất một bài. */
+var DATA = {
+  email: "nlhduy1542000@gmail.com",
+  phone: "0912 158 687",  /* số điện thoại/Zalo; để trống thì ẩn */
+  cv: "",     /* link CV, VD link Google Drive ở chế độ "Bất kỳ ai có đường liên kết" */
+  status: "Sẵn sàng thực tập toàn thời gian từ đầu tháng 1/2027",
+  hero: {
+    eyebrow: "Sinh viên Quản lý kinh tế · Đại học Thương mại · Hà Nội",
+    lead: "Mình đang học năm cuối, thích tâm lý học và hay quan sát xem người ta nghĩ gì, cảm thấy gì, vì sao chọn món này mà không chọn món kia. Bạn bè hay tin tưởng tìm đến mình để tâm sự, và mình thường giúp họ nhận ra điều đang khiến họ rối để hiểu bản thân hơn. Sự tò mò về con người đó dẫn mình tới nghiên cứu hành vi người tiêu dùng, tư vấn khóa học và dạy tiếng Anh giao tiếp."
+  },
+  areas: [
+    { t: "Hành vi người tiêu dùng", d: "Đồng tác giả đề tài nghiên cứu khoa học sinh viên về tác động của các yếu tố xã hội đến quyết định mua mỹ phẩm trực tuyến." },
+    { t: "Nghiên cứu và phân tích số liệu", d: "Tìm đọc tài liệu, thu thập và xử lý dữ liệu khảo sát bằng SPSS cho đề tài NCKH; trong các bài thảo luận nhóm cũng thường nhận phần tìm và phân tích số liệu." },
+    { t: "Tư vấn và bán hàng", d: "Tư vấn khóa học tiếng Anh cho hơn 80 học viên và phụ huynh tại Bee English Community qua tin nhắn và điện thoại; trực tiếp chốt 2 học viên đăng ký khóa học trên 20 triệu đồng, mang về hơn 40 triệu doanh thu." },
+    { t: "Trưởng nhóm, slide và thuyết trình", d: "Thường xuyên làm trưởng nhóm trong các bài thảo luận nhóm, hay phụ trách slide và trực tiếp thuyết trình. Slide mình làm từng được giảng viên khen, có bài nhóm đạt 9.4 điểm." },
+    { t: "Làm video và nội dung", d: "Với các môn cần làm video, mình tự viết kịch bản và lên ý tưởng cảnh quay, được khen là sáng tạo. Hồi cấp 3 mình dựng bản lồng tiếng một phim hoạt hình dài 22 phút từ line thoại của cả tổ; ngoài giờ tự làm bản karaoke cho những bài mình thích và làm nội dung chia sẻ, phân tích nhạc trên TikTok." },
+    { t: "Ứng dụng AI vào công việc", d: "Dùng AI thường xuyên từ 2024 và chọn công cụ theo từng việc: Claude là công cụ chính, mình tự dựng một agent Claude hỗ trợ lên khung buổi dạy tiếng Anh giao tiếp; Gemini và Claude hỗ trợ làm slide; Grok cho việc tìm nguồn tài liệu và các việc đơn giản hằng ngày. Ở các bài nhóm, AI giúp tìm và phân tích số liệu nhanh hơn. AI làm bản nháp, còn chỉnh sửa và chốt nội dung cuối cùng là việc của mình." }
+  ],
+  stats: [
+    { n: "7.5", l: "IELTS overall, Listening 9.0 và Reading 8.5 (thi tháng 9/2026)" },
+    { n: "244", l: "người tiêu dùng được khảo sát trong đề tài NCKH, mình phụ trách thu thập và xử lý dữ liệu" },
+    { n: "80+", l: "học viên và phụ huynh mình đã tư vấn tại Bee English Community" },
+    { n: "40tr+", l: "doanh thu từ 2 học viên mình chốt tại Bee English, mỗi khóa trên 20 triệu" },
+    { n: "3.0", l: "GPA hệ 4 tại Đại học Thương mại" }
+  ],
+  journey: [
+    { d: "2023 – nay", t: "Đại học Thương mại", p: "Học ngành Quản lý kinh tế, hiện đang là sinh viên năm cuối." },
+    { d: "2024 – 2025", t: "Bee English Community", p: "Tư vấn khóa học tiếng Anh cho hơn 80 học viên và phụ huynh qua tin nhắn và điện thoại. Chốt được 2 học viên đăng ký khóa trên 20 triệu đồng, tổng doanh thu hơn 40 triệu." },
+    { d: "2024 – 2025", t: "Đề tài nghiên cứu khoa học sinh viên", p: "Cùng nhóm 4 sinh viên nghiên cứu quyết định mua mỹ phẩm trực tuyến. Mình tìm đọc và lọc tài liệu tham khảo, thu thập và xử lý dữ liệu khảo sát 244 người tiêu dùng." },
+    { d: "9/2026", t: "IELTS 7.5", p: "Overall 7.5, trong đó Listening 9.0 và Reading 8.5." },
+    { d: "11/2026 – nay", t: "Gia sư tiếng Anh giao tiếp", p: "Dạy tiếng Anh giao tiếp cho người đi làm; tự dựng một agent Claude để hỗ trợ lên khung cho từng buổi dạy." },
+    { d: "Từ 1/2027", t: "Thực tập", p: "Tìm vị trí thực tập toàn thời gian về kinh doanh, kế hoạch hoặc phân tích. Có thể bắt đầu ngay đầu tháng 1/2027 và mong được làm chính thức nếu phù hợp." }
+  ],
+  parttime: [
+    { t: "Nhà hàng Umai29", p: "Làm 2 tháng, luân phiên giữa bếp, thu ngân và phục vụ bàn." },
+    { t: "Phát tờ rơi", p: "Làm thêm phát tờ rơi trực tiếp cho khách hàng." }
+  ],
+  projects: [
+    {
+      t: "Tác động của các yếu tố xã hội đến quyết định mua hàng mỹ phẩm trực tuyến của người tiêu dùng",
+      type: "Nghiên cứu khoa học sinh viên", status: "Hoàn thành 2025",
+      role: "Đồng tác giả, nhóm 4 sinh viên. Mình tìm đọc và lọc tài liệu tham khảo, thu thập và xử lý dữ liệu.",
+      d: "Khảo sát 244 người tiêu dùng từng mua mỹ phẩm trực tuyến (10/2024 – 02/2025), xử lý bằng SPSS với Cronbach's Alpha, EFA và hồi quy tuyến tính bội. Cả 5 yếu tố xã hội đều tác động cùng chiều đến quyết định mua và cùng giải thích được 56,9% sự biến thiên của quyết định này.",
+      findingsTitle: "Mức tác động đến quyết định mua (hệ số β chuẩn hóa)",
+      findings: [
+        { k: "Vai trò và địa vị xã hội", s: "Vai trò, địa vị", b: 0.324 },
+        { k: "Nhóm tham khảo", s: "Nhóm tham khảo", b: 0.262 },
+        { k: "Gia đình", s: "Gia đình", b: 0.253 },
+        { k: "Chuẩn mực xã hội", s: "Chuẩn mực xã hội", b: 0.249 },
+        { k: "Phương tiện truyền thông xã hội", s: "Mạng xã hội", b: 0.174 }
+      ],
+      anim: true, wide: true,
+      note: "Giảng viên hướng dẫn: ThS. Ninh Thị Hoàng Lan. Đề tài được giảng viên nhận xét là đủ điều kiện để phát triển thành bài báo khoa học.",
+      tags: ["Hành vi tiêu dùng", "Khảo sát định lượng", "SPSS", "Hồi quy tuyến tính"], featured: true
+    },
+    {
+      t: "Lồng tiếng một phim hoạt hình dài 22 phút",
+      type: "Dự án cá nhân", status: "Hồi cấp 3",
+      role: "Mình thu thập line thoại của từng thành viên trong tổ rồi tự ghép thành bản lồng tiếng hoàn chỉnh.",
+      d: "Dự án làm cùng tổ hồi cấp 3: mỗi bạn thu âm phần thoại của mình, mình gom lại, khớp với hình và dựng thành một tập phim dài 22 phút.",
+      link: "https://drive.google.com/file/d/1lSqsmJmqZDa66yp85iPbrIGYHqRzT9IP/view", linkText: "Xem video trên Google Drive →",
+      tags: ["Dựng video", "Lồng tiếng", "Phối hợp nhóm"], featured: false, wide: true
+    }
+  ],
+  /* Mỗi bài viết: { t: "Tiêu đề", date: "11/2026", tag: "Học tập", body: ["Đoạn 1", "Đoạn 2"] } */
+  posts: [],
+  soon: [
+    "Từ phát tờ rơi đến tư vấn khóa học: mình học được gì về bán hàng",
+    "Làm bài nghiên cứu khoa học đầu tiên",
+    "Cách mình dùng AI trong học tập và nghiên cứu"
+  ]
 };
-function esc(v){return String(v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[c]})}
-function contact(){var phone=DATA.phone.replace(/[^\d+]/g,"");return '<section class="contact"><span class="status"><span class="dot"></span>'+esc(DATA.status)+'</span><h2 class="sec">Nhắn cho mình</h2><div class="mail"><code>'+esc(DATA.email)+'</code><button class="btn" id="copyMail">Sao chép email</button></div><div class="mail"><code>'+esc(DATA.phone)+'</code><a class="btn" href="tel:'+phone+'">Gọi điện</a><a class="btn" href="https://zalo.me/'+encodeURIComponent(phone)+'" target="_blank">Nhắn Zalo</a></div></section>'}
-function bars(p){var max=Math.max.apply(null,p.findings.map(function(f){return f[2]}));return '<div class="bars">'+p.findings.map(function(f){return '<div class="bar"><span class="k">'+esc(f[0])+'</span><span class="track"><i style="width:'+((f[2]/max)*100).toFixed(1)+'%"></i></span><span class="v">'+f[2].toFixed(3).replace('.',',')+'</span></div>'}).join('')+'</div>'}
-function project(p){var tags=(p.tags||[]).map(function(x){return '<span class="chip">'+esc(x)+'</span>'}).join('');return '<article class="card wide"><div class="meta"><span class="chip">'+esc(p.type)+'</span><span class="chip ok">'+esc(p.status)+'</span></div><h3>'+esc(p.title)+'</h3><p><strong>'+esc(p.role)+'</strong></p><p>'+esc(p.desc)+'</p>'+ (p.findings?bars(p):'')+(p.note?'<p>'+esc(p.note)+'</p>':'')+(p.link?'<a class="btn" href="'+esc(p.link)+'" target="_blank">Xem video trên Google Drive →</a>':'')+'<div class="meta">'+tags+'</div></article>'}
-function home(){return '<p class="eyebrow">'+esc(DATA.hero.eyebrow)+'</p><h1 class="hero">Mình là <span class="mark">Duy.</span></h1><p class="lead">'+esc(DATA.hero.lead)+'</p><div class="cta"><a class="btn solid" href="#projects">Xem dự án</a><a class="btn" href="#journey">Hành trình của mình</a></div><div class="block"><div class="head"><h2 class="sec">Mình làm những gì</h2></div>'+DATA.areas.map(function(a){return '<div class="row"><h3>'+esc(a[0])+'</h3><p>'+esc(a[1])+'</p></div>'}).join('')+'</div><div class="block"><div class="head"><h2 class="sec">Vài con số</h2></div><div class="stats" style="--n:'+DATA.stats.length+'">'+DATA.stats.map(function(s){return '<div class="stat"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>'}).join('')+'</div></div><div class="block"><div class="head"><h2 class="sec">Dự án nổi bật</h2></div><div class="cards">'+project(DATA.projects[0])+'</div></div>'+contact()}
-function journey(){return '<h1 class="page-title">Hành trình</h1><p class="page-sub">Những việc mình đã trải qua khi học và đi làm thêm, xếp theo thời gian.</p>'+DATA.journey.map(function(j){return '<div class="row"><div class="date">'+esc(j[0])+'</div><div><p class="t">'+esc(j[1])+'</p><p>'+esc(j[2])+'</p></div></div>'}).join('')+'<p class="sub-h">Việc làm thêm khác</p>'+DATA.parttime.map(function(j){return '<div class="row"><div class="date">Làm thêm</div><div><p class="t">'+esc(j[0])+'</p><p>'+esc(j[1])+'</p></div></div>'}).join('')+contact()}
-function projects(){return '<h1 class="page-title">Dự án</h1><p class="page-sub">Dự án mình đã làm trong lúc học.</p><div class="cards">'+DATA.projects.map(project).join('')+'</div>'+contact()}
-var render={home:home,journey:journey,projects:projects};
-function route(){var name=location.hash.slice(1);if(!render[name])name='home';['home','journey','projects'].forEach(function(id){var el=document.getElementById(id);el.hidden=id!==name;if(id===name)el.innerHTML=render[id]()});document.querySelectorAll('[data-nav]').forEach(function(a){a.toggleAttribute('aria-current',a.dataset.nav===name)});bind()}
-function bind(){var b=document.getElementById('copyMail');if(b)b.onclick=function(){navigator.clipboard.writeText(DATA.email).then(function(){b.textContent='Đã sao chép'},function(){b.textContent='Không thể sao chép'})}}
-window.addEventListener('hashchange',route);route();
-(function(){var root=document.documentElement,btn=document.getElementById('themeBtn');try{var saved=localStorage.getItem('duy-theme');if(saved==='dark'||saved==='light')root.dataset.theme=saved}catch(e){}btn.onclick=function(){var cur=root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),next=cur==='dark'?'light':'dark';root.dataset.theme=next;try{localStorage.setItem('duy-theme',next)}catch(e){}}})();
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+function contactBlock() {
+  var phone = DATA.phone ? String(DATA.phone).replace(/[^\d+]/g, "") : "";
+  return '<section class="contact">' +
+    '<span class="status"><span class="dot"></span> ' + esc(DATA.status) + '</span>' +
+    '<h2 class="sec">Nhắn cho mình</h2>' +
+    '<div class="mail"><code id="mailText">' + esc(DATA.email) + '</code>' +
+    '<button class="btn" type="button" id="copyMail">Sao chép email</button></div>' +
+    (phone ? '<div class="mail"><code>' + esc(DATA.phone) + '</code>' +
+      '<a class="btn" href="tel:' + esc(phone) + '">Gọi điện</a>' +
+      '<a class="btn" href="https://zalo.me/' + encodeURIComponent(phone) + '" target="_blank" rel="noopener">Nhắn Zalo</a></div>' : '') +
+    (DATA.cv ? '<div class="mail"><a class="btn solid" href="' + esc(DATA.cv) + '" target="_blank" rel="noopener">Xem CV (PDF)</a></div>' : '') +
+    '</section>';
+}
+
+/* Thanh kết quả: độ dài tỉ lệ với hệ số, thanh dài nhất = hệ số lớn nhất */
+function findingBars(p) {
+  if (!p.findings || !p.findings.length) return '';
+  var max = Math.max.apply(null, p.findings.map(function (f) { return f.b; }));
+  return '<div class="bars"><p class="bars-h">' + esc(p.findingsTitle || "Kết quả chính") + '</p>' +
+    p.findings.map(function (f) {
+      return '<div class="bar"><span class="k">' + esc(f.k) + '</span>' +
+        '<span class="track"><i style="width:' + (f.b / max * 100).toFixed(1) + '%"></i></span>' +
+        '<span class="v">' + esc(f.b.toFixed(3).replace(".", ",")) + '</span></div>';
+    }).join("") + '</div>';
+}
+
+function fieldFigure() {
+  return '<figure class="anim"><canvas class="field" role="img" aria-label="Hình động: các chấm tượng trưng cho người tiêu dùng đi qua năm yếu tố xã hội và bị kéo dần về phía quyết định mua"></canvas>' +
+    '<figcaption>Minh họa từ chính đề tài: mỗi chấm là một người tiêu dùng đi qua năm yếu tố xã hội. Yếu tố có hệ số β càng lớn thì vòng tròn càng lớn, càng đậm và kéo càng mạnh; chấm nào đủ lực kéo sẽ chuyển vàng và đi tới quyết định mua. Rê chuột hoặc chạm vào từng yếu tố để xem hệ số.</figcaption></figure>';
+}
+
+function projectCard(p) {
+  var meta = '<div class="meta"><span class="chip">' + esc(p.type) + '</span>' +
+    (p.status ? '<span class="chip ok">' + esc(p.status) + '</span>' : '') + '</div>';
+  var tags = p.tags && p.tags.length
+    ? '<div class="meta">' + p.tags.map(function (g) { return '<span class="chip">' + esc(g) + '</span>'; }).join("") + '</div>' : '';
+  return '<article class="card' + (p.wide ? ' wide' : '') + '">' + meta + '<h3>' + esc(p.t) + '</h3>' +
+    (p.role ? '<p class="role">' + esc(p.role) + '</p>' : '') +
+    '<p>' + esc(p.d) + '</p>' +
+    (p.anim ? fieldFigure() : '') +
+    findingBars(p) +
+    (p.note ? '<p class="note">' + esc(p.note) + '</p>' : '') +
+    (p.link ? '<a class="more" href="' + esc(p.link) + '" target="_blank" rel="noopener">' + esc(p.linkText || "Xem thêm →") + '</a>' : '') +
+    tags + '</article>';
+}
+
+function renderHome() {
+  var h = DATA.hero;
+  var featured = DATA.projects.filter(function (p) { return p.featured; });
+  return '<p class="eyebrow">' + esc(h.eyebrow) + '</p>' +
+    '<h1 class="hero">Mình là <span class="mark">Duy.</span></h1>' +
+    '<p class="lead">' + esc(h.lead) + '</p>' +
+    '<div class="cta"><a class="btn solid" href="#projects">Xem dự án</a><a class="btn" href="#journey">Hành trình của mình</a></div>' +
+
+    '<div class="block"><div class="head"><h2 class="sec">Mình làm những gì</h2></div>' +
+    DATA.areas.map(function (a) {
+      return '<div class="row"><h3>' + esc(a.t) + '</h3><p>' + esc(a.d) + '</p></div>';
+    }).join("") + '</div>' +
+
+    '<div class="block"><div class="head"><h2 class="sec">Vài con số</h2></div><div class="stats" style="--n:' + DATA.stats.length + '">' +
+    DATA.stats.map(function (s) {
+      return '<div class="stat"><b>' + esc(s.n) + '</b><span>' + esc(s.l) + '</span></div>';
+    }).join("") + '</div></div>' +
+
+    '<div class="block"><div class="head"><h2 class="sec">Dự án nổi bật</h2>' +
+    (DATA.projects.length > featured.length ? '<a class="more" href="#projects">Xem tất cả →</a>' : '') + '</div>' +
+    '<div class="cards">' + featured.map(projectCard).join("") + '</div></div>' +
+    contactBlock();
+}
+
+function renderJourney() {
+  return '<h1 class="page-title">Hành trình</h1>' +
+    '<p class="page-sub">Những việc mình đã trải qua khi học và đi làm thêm, xếp theo thời gian.</p>' +
+    DATA.journey.map(function (j) {
+      return '<div class="row"><div class="date">' + esc(j.d) + '</div><div><p class="t">' + esc(j.t) + '</p><p>' + esc(j.p) + '</p></div></div>';
+    }).join("") +
+    '<p class="sub-h">Việc làm thêm khác</p>' +
+    DATA.parttime.map(function (j) {
+      return '<div class="row"><div class="date">Làm thêm</div><div><p class="t">' + esc(j.t) + '</p><p>' + esc(j.p) + '</p></div></div>';
+    }).join("") +
+    contactBlock();
+}
+
+function renderProjects() {
+  return '<h1 class="page-title">Dự án</h1>' +
+    '<p class="page-sub">Dự án mình đã làm trong lúc học.</p>' +
+    '<div class="cards">' + DATA.projects.map(projectCard).join("") + '</div>' +
+    contactBlock();
+}
+
+function renderThoughts() {
+  var list = DATA.posts.length
+    ? DATA.posts.map(function (p) {
+        return '<details class="post"><summary>' + esc(p.t) + '</summary>' +
+          '<p class="eyebrow" style="margin:8px 0 0">' + esc(p.date || "") + (p.tag ? ' · ' + esc(p.tag) : '') + '</p>' +
+          '<div class="body">' + (p.body || []).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join("") + '</div></details>';
+      }).join("")
+    : "";
+  var soon = '<p class="sub-h">Sắp viết</p><div class="soon">' +
+    DATA.soon.map(function (s) {
+      return '<div class="row"><div class="date">Sắp viết</div><div><p class="t" style="margin:0">' + esc(s) + '</p></div></div>';
+    }).join("") + '</div>';
+  return '<h1 class="page-title">Góc nghĩ</h1>' +
+    '<p class="page-sub">Ghi chú về những gì mình đã trải qua khi học và đi làm thêm.</p>' +
+    list + soon + contactBlock();
+}
+
+var VIEWS = ["home", "journey", "projects", "thoughts"];
+var RENDER = { home: renderHome, journey: renderJourney, projects: renderProjects, thoughts: renderThoughts };
+
+function copyMailHandler() {
+  var btn = document.getElementById("copyMail");
+  var txt = document.getElementById("mailText");
+  if (!btn || !txt) return;
+  btn.addEventListener("click", function () {
+    function fallback() {
+      var r = document.createRange();
+      r.selectNodeContents(txt);
+      var s = window.getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+      btn.textContent = "Đã chọn sẵn email, hãy sao chép";
+    }
+    try {
+      navigator.clipboard.writeText(DATA.email).then(function () {
+        btn.textContent = "Đã sao chép";
+        setTimeout(function () { btn.textContent = "Sao chép email"; }, 1800);
+      }, fallback);
+    } catch (e) { fallback(); }
+  });
+}
+
+/* Hình động trong thẻ đề tài: người tiêu dùng đi qua 5 yếu tố xã hội, đủ lực kéo thì tới quyết định mua.
+   Màn rộng: dòng người đi từ trái sang phải. Màn hẹp: đi từ trên xuống, quyết định mua ở đáy. */
+var fieldStop = null;
+function startField(cv) {
+  var cx = cv.getContext && cv.getContext("2d");
+  if (!cx || !("ResizeObserver" in window)) return function () {};
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var src = DATA.projects[0].findings;
+  var SPOTS_H = [[0.30, 0.27], [0.52, 0.17], [0.27, 0.70], [0.50, 0.80], [0.62, 0.50]];
+  var SPOTS_V = [[0.27, 0.20], [0.74, 0.17], [0.50, 0.42], [0.24, 0.62], [0.76, 0.60]];
+  var bmax = Math.max.apply(null, src.map(function (f) { return f.b; }));
+  var FACT = src.map(function (f) { return { k: f.s || f.k, b: f.b, x: 0, y: 0, px: 0, py: 0, r: 10, R: 20 }; });
+  var goal = { x: 0.86, y: 0.5, px: 0, py: 0, r: 30 };
+  var P = [], C = {};
+  var W = 0, H = 0, S = 1, vert = false, bought = 0, pulse = 0, hover = -1, running = false, inView = false, last = 0;
+  var BODY = "'Be Vietnam Pro', system-ui, sans-serif", MONO = "'JetBrains Mono', ui-monospace, monospace";
+
+  function hexA(h, a) {
+    h = String(h).trim();
+    if (h.charAt(0) !== "#") return h;
+    if (h.length === 4) h = "#" + h[1] + h[1] + h[2] + h[2] + h[3] + h[3];
+    var n = parseInt(h.slice(1), 16);
+    return "rgba(" + (n >> 16) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
+  }
+  function readColors() {
+    var cs = getComputedStyle(document.documentElement);
+    C.ink = cs.getPropertyValue("--ink").trim() || "#0F1F19";
+    C.ink2 = cs.getPropertyValue("--ink-2").trim() || "#4A5B54";
+    C.accent = cs.getPropertyValue("--accent").trim() || "#0B7A58";
+    C.rule = cs.getPropertyValue("--rule").trim() || "#C6D2CA";
+    C.gold = String(cs.colorScheme || "").indexOf("dark") >= 0 ? "#F4D35E" : "#D4A20A";
+  }
+  function spawn(p, firstTime) {
+    if (vert) {
+      p.x = W * (0.06 + Math.random() * 0.88);
+      p.y = firstTime ? Math.random() * H * 0.7 : -10 - Math.random() * 60;
+    } else {
+      p.x = firstTime ? Math.random() * W * 0.7 : -10 - Math.random() * 60;
+      p.y = H * (0.06 + Math.random() * 0.88);
+    }
+    p.lx = p.x; p.ly = p.y;
+    p.v = 0.35 + Math.random() * 0.55; p.vx = 0; p.vy = 0;
+    p.inf = 0; p.th = 0.25 + Math.random() * 0.4; p.st = 0;
+    p.ph = Math.random() * 6.283; p.r = 1.6 + Math.random() * 1.4;
+    return p;
+  }
+  function layout() {
+    var box = cv.getBoundingClientRect();
+    if (!box.width || !box.height) return false;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = box.width; H = box.height;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    S = Math.max(0.62, Math.min(1, W / 620));
+    var wasVert = vert;
+    vert = W < 560;
+    var spots = vert ? SPOTS_V : SPOTS_H;
+    FACT.forEach(function (f, i) { f.x = spots[i][0]; f.y = spots[i][1]; f.px = f.x * W; f.py = f.y * H; f.r = (14 + f.b * 70) * S; f.R = f.r * 2.6; });
+    goal.x = vert ? 0.5 : 0.86; goal.y = vert ? 0.86 : 0.5;
+    goal.px = goal.x * W; goal.py = goal.y * H; goal.r = 30 * S;
+    var n = Math.round(Math.max(50, Math.min(140, W * H / 4200)));
+    while (P.length < n) P.push(spawn({}, true));
+    P.length = n;
+    if (wasVert !== vert) P.forEach(function (p) { spawn(p, true); });
+    return true;
+  }
+  function step(dt, t) {
+    P.forEach(function (p) {
+      p.lx = p.x; p.ly = p.y;
+      if (p.st === 0) {
+        var drift = p.v * dt * (0.6 + S * 0.6), wob = Math.sin(t * 0.0016 + p.ph) * 0.35 * dt;
+        if (vert) { p.y += drift; p.x += wob; } else { p.x += drift; p.y += wob; }
+        FACT.forEach(function (f) {
+          var dx = f.px - p.x, dy = f.py - p.y, d = Math.sqrt(dx * dx + dy * dy) || 1;
+          if (d < f.R) {
+            var w = 1 - d / f.R;
+            p.inf += f.b * w * 0.034 * dt;
+            p.x += (-dy / d) * w * 0.7 * dt;
+            p.y += (dx / d) * w * 0.7 * dt;
+            if (d < f.r + 4) { p.x -= (dx / d) * 1.2 * dt; p.y -= (dy / d) * 1.2 * dt; }
+          }
+        });
+        if (p.inf >= p.th) { p.st = 1; p.vx = vert ? 0 : p.v; p.vy = vert ? p.v : 0; }
+        var out = vert ? (p.y > H + 12 || p.x < -12 || p.x > W + 12) : (p.x > W + 12 || p.y < -12 || p.y > H + 12);
+        if (out) spawn(p, false);
+      } else {
+        var gx = goal.px - p.x, gy = goal.py - p.y, gd = Math.sqrt(gx * gx + gy * gy) || 1;
+        p.vx = p.vx * 0.94 + (gx / gd) * 0.24 * dt;
+        p.vy = p.vy * 0.94 + (gy / gd) * 0.24 * dt;
+        p.x += p.vx * dt; p.y += p.vy * dt;
+        if (gd < goal.r * 0.7) { bought++; pulse = 1; spawn(p, false); }
+      }
+    });
+    pulse *= Math.pow(0.9, dt);
+  }
+  function label(txt, x, y, font, color) {
+    cx.font = font;
+    var w = cx.measureText(txt).width;
+    cx.fillStyle = color;
+    cx.fillText(txt, Math.max(w / 2 + 6, Math.min(W - w / 2 - 6, x)), y);
+  }
+  function bagIcon(x, y, s) {
+    cx.strokeStyle = "#0F1F19"; cx.lineWidth = 2 * s; cx.lineJoin = "round";
+    cx.beginPath(); cx.moveTo(x - 9 * s, y - 5 * s); cx.lineTo(x + 9 * s, y - 5 * s); cx.lineTo(x + 7.5 * s, y + 10 * s); cx.lineTo(x - 7.5 * s, y + 10 * s); cx.closePath(); cx.stroke();
+    cx.beginPath(); cx.arc(x, y - 5 * s, 4.5 * s, Math.PI, 0); cx.stroke();
+  }
+  function draw(t) {
+    cx.clearRect(0, 0, W, H);
+    cx.lineWidth = 1; cx.setLineDash([3, 6]); cx.strokeStyle = C.rule;
+    FACT.forEach(function (f) { cx.beginPath(); cx.moveTo(f.px, f.py); cx.lineTo(goal.px, goal.py); cx.stroke(); });
+    cx.setLineDash([]);
+    cx.lineCap = "round";
+    P.forEach(function (p) {
+      var col = p.st ? C.gold : (p.inf > 0 ? hexA(C.accent, 0.85) : hexA(C.ink2, 0.5));
+      var dx = p.x - p.lx, dy = p.y - p.ly;
+      if (dx * dx + dy * dy < 400) {
+        cx.globalAlpha = 0.3; cx.strokeStyle = col; cx.lineWidth = p.r * 1.6;
+        cx.beginPath(); cx.moveTo(p.x - dx * 5, p.y - dy * 5); cx.lineTo(p.x, p.y); cx.stroke();
+        cx.globalAlpha = 1;
+      }
+      cx.fillStyle = col; cx.beginPath(); cx.arc(p.x, p.y, p.st ? p.r + 0.6 : p.r, 0, 6.283); cx.fill();
+    });
+    cx.textAlign = "center"; cx.textBaseline = "alphabetic";
+    var fs = Math.max(13, Math.round(14 * S));
+    FACT.forEach(function (f, i) {
+      var on = hover === i;
+      cx.strokeStyle = hexA(C.accent, on ? 0.9 : 0.45); cx.lineWidth = on ? 2.5 : 1.5;
+      cx.beginPath(); cx.arc(f.px, f.py, f.r + 7 + Math.sin(t * 0.0024 + i * 1.3) * 3, 0, 6.283); cx.stroke();
+      cx.fillStyle = hexA(C.accent, 0.25 + 0.55 * f.b / bmax);
+      cx.beginPath(); cx.arc(f.px, f.py, f.r, 0, 6.283); cx.fill();
+      var ly = f.py + f.r + fs + 8;
+      label(f.k, f.px, ly, "600 " + fs + "px " + BODY, C.ink);
+      if (on) label("β = " + f.b.toFixed(3).replace(".", ","), f.px, f.y > (vert ? 0.55 : 0.7) ? f.py - f.r - 14 : ly + fs + 4, "500 " + fs + "px " + MONO, C.ink2);
+    });
+    var gr = goal.r * (1 + pulse * 0.22);
+    cx.strokeStyle = hexA(C.accent, 0.5); cx.lineWidth = 1.5; cx.beginPath(); cx.arc(goal.px, goal.py, gr + 8, 0, 6.283); cx.stroke();
+    cx.fillStyle = "#F4D35E"; cx.beginPath(); cx.arc(goal.px, goal.py, gr, 0, 6.283); cx.fill();
+    bagIcon(goal.px, goal.py + S, S);
+    label("Quyết định mua", goal.px, goal.py - gr - 16, "700 " + fs + "px " + BODY, C.ink);
+    label(bought + " người", goal.px, goal.py + gr + fs + 12, "500 " + fs + "px " + MONO, C.ink2);
+  }
+  function settle() { for (var i = 0; i < 700; i++) step(1, i * 16.67); draw(0); }
+  function loop(now) {
+    if (!running) return;
+    var dt = Math.min(3, (now - (last || now)) / 16.67) || 1;
+    last = now;
+    step(dt, now); draw(now);
+    requestAnimationFrame(loop);
+  }
+  function start() { if (running || reduce || !W) return; running = true; last = 0; requestAnimationFrame(loop); }
+  function stop() { running = false; }
+  function redraw() { if (!W || running) return; if (reduce) settle(); else draw(performance.now()); }
+  function pick(e) {
+    var b = cv.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    hover = -1;
+    FACT.forEach(function (f, i) { if (Math.sqrt((f.px - x) * (f.px - x) + (f.py - y) * (f.py - y)) < f.r + 12) hover = i; });
+    cv.style.cursor = hover >= 0 ? "pointer" : "default";
+    if (!running && W) draw(performance.now());
+  }
+  function unpick() { hover = -1; if (!running && W) draw(performance.now()); }
+  function onVis() { if (document.hidden) stop(); else if (inView) start(); }
+  function onScheme() { readColors(); redraw(); }
+
+  readColors();
+  cv.addEventListener("pointermove", pick);
+  cv.addEventListener("pointerdown", pick);
+  cv.addEventListener("pointerleave", unpick);
+  var fieldRO = new ResizeObserver(function () {
+    if (!layout()) return;
+    if (reduce) settle();
+    else { draw(performance.now()); if (inView && !document.hidden) start(); }
+  });
+  fieldRO.observe(cv);
+  var fieldIO = null;
+  if ("IntersectionObserver" in window) {
+    fieldIO = new IntersectionObserver(function (es) { es.forEach(function (e) { inView = e.isIntersecting; if (inView && !document.hidden) start(); else stop(); }); });
+    fieldIO.observe(cv);
+  } else { inView = true; }
+  document.addEventListener("visibilitychange", onVis);
+  var themeMO = new MutationObserver(onScheme);
+  themeMO.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  var schemeMQ = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  if (schemeMQ && schemeMQ.addEventListener) schemeMQ.addEventListener("change", onScheme);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(redraw);
+
+  return function () {
+    running = false;
+    fieldRO.disconnect();
+    if (fieldIO) fieldIO.disconnect();
+    themeMO.disconnect();
+    document.removeEventListener("visibilitychange", onVis);
+    if (schemeMQ && schemeMQ.removeEventListener) schemeMQ.removeEventListener("change", onScheme);
+  };
+}
+
+var first = true;
+function route() {
+  var h = (location.hash || "").slice(1);
+  var v = VIEWS.indexOf(h) >= 0 ? h : "home";
+  VIEWS.forEach(function (name) {
+    var el = document.getElementById("view-" + name);
+    el.hidden = name !== v;
+    if (name === v) el.innerHTML = RENDER[name]();
+  });
+  document.querySelectorAll("[data-nav]").forEach(function (a) {
+    if (a.getAttribute("data-nav") === v) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  /* Góc nghĩ chỉ hiện trên menu khi đã có bài viết */
+  var tl = document.querySelector('[data-nav="thoughts"]');
+  if (tl) tl.hidden = !DATA.posts.length;
+  copyMailHandler();
+  if (fieldStop) { fieldStop(); fieldStop = null; }
+  var fc = document.querySelector("#view-" + v + " canvas.field");
+  if (fc) fieldStop = startField(fc);
+  if (!first) window.scrollTo(0, 0);
+  first = false;
+}
+window.addEventListener("hashchange", route);
+route();
+
+/* Giao diện sáng tối */
+(function () {
+  var root = document.documentElement;
+  try {
+    var saved = localStorage.getItem("duy-theme");
+    if (saved === "dark" || saved === "light") root.setAttribute("data-theme", saved);
+  } catch (e) {}
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var cur = root.getAttribute("data-theme");
+    if (!cur) cur = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("duy-theme", next); } catch (e) {}
+  });
+})();
 </script>
+
 </body>
 </html>
